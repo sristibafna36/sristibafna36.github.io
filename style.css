@@ -1,0 +1,61 @@
+@font-face{font-family:"Atkinson Next";src:url(fonts/atkinson-next.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:"Atkinson Next";src:url(fonts/atkinson-next-ext.woff2) format("woff2");font-weight:200 800;font-display:swap;unicode-range:U+0100-02FF}
+/* Colours come from the photo: jacket yellow, arena violet */
+:root{--ink:#2b1850;--soft:#5d5175;--violet:#5a2ca6;--yellow:#e6c619;--line:#d9d3e6;--bg:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1.5rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Atkinson Next",Verdana,sans-serif}
+.wrap{max-width:70rem;margin-inline:auto;padding-inline:clamp(1.25rem,4vw,2.5rem)}
+a{color:var(--violet);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}
+h1,h2,h3,p,dl{margin:0}
+.skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:1rem;background:var(--yellow);padding:.5rem 1rem;color:var(--ink)}
+
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 2rem;padding-block:1.5rem}
+.top a{color:var(--ink);text-decoration:none}.top a:hover{text-decoration:underline}
+.top div{display:flex;gap:1.5rem}
+.name{font-weight:750;font-size:1.375rem;line-height:1.2}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,21rem);gap:clamp(2rem,5vw,4rem);align-items:start;padding-block:clamp(.75rem,3vh,2.5rem) clamp(2.5rem,6vw,4.5rem)}
+h1{font-size:clamp(1.65rem,min(3.7vw,6.1vh),2.7rem);font-weight:650;line-height:1.1;letter-spacing:-.015em}
+.w{display:inline-block;min-width:max(.65em,1.6rem);vertical-align:top;margin-bottom:.28em}
+.w i{display:block;position:relative;height:calc(var(--b)*.055em);margin-top:.1em;background:var(--yellow)}
+.w i::after{content:attr(data-bits);position:absolute;top:.15rem;left:.25rem;font:600 .8rem/1 "Atkinson Next",sans-serif;letter-spacing:0;color:var(--ink);opacity:0}
+.bits .w i{height:calc(var(--b)*.055em + .9rem)}
+.bits .w i::after{opacity:1}
+.note{max-width:34rem;margin-top:1rem;color:var(--soft)}
+button{font:inherit;color:var(--violet);background:none;border:0;padding:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em;cursor:pointer}
+.hero img{width:100%;height:auto;display:block}
+figure{margin:0}
+figcaption{margin-top:.6rem;color:var(--soft)}
+
+.row{display:grid;grid-template-columns:12rem minmax(0,1fr);gap:1.25rem 3rem;padding-block:clamp(2.25rem,5vw,3.5rem)}
+.row::before{content:"";grid-column:1/-1;height:1px;background:var(--line);margin-bottom:1rem}
+h2{font-size:1.375rem;font-weight:700;line-height:1.25}
+.lead{font-size:1.25rem;line-height:1.55;max-width:42rem}
+.lead p+p{margin-top:1rem}
+.lead .links{display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;font-size:1.0625rem}
+article{max-width:44rem}
+article+article{margin-top:2.25rem}
+article header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 1.5rem}
+h3{font-size:1.1875rem;font-weight:700;line-height:1.35}
+.when,.where{color:var(--soft)}
+.where{margin-bottom:.4rem}
+.small+.small{margin-top:1.5rem}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:2rem 3rem}
+.two .small+.small{margin-top:0}
+dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:.6rem 2rem;max-width:46rem}
+dt{font-weight:700}dd{margin:0;color:var(--soft)}
+
+footer{background:var(--ink);color:#fff;padding-block:clamp(3rem,7vw,5rem);margin-top:2rem}
+footer a{color:var(--yellow)}
+footer p{font-size:clamp(1.25rem,3.6vw,2.2rem);font-weight:650;margin-top:.5rem;overflow-wrap:anywhere}
+footer .links{display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;font-size:1.0625rem;font-weight:400;margin-top:1.5rem}
+
+@media (max-width:52rem){
+  .hero,.row{grid-template-columns:minmax(0,1fr)}
+  .hero figure{max-width:21rem}
+}
+@media (max-width:34rem){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:.8rem}.top div{gap:1.1rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

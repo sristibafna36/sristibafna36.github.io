@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sristi Bafna</title>
+<meta name="description" content="Sristi Bafna is a data science master’s student at Johns Hopkins working on language models, human behavior and evaluation.">
+<meta property="og:title" content="Sristi Bafna">
+<meta property="og:description" content="Language models, human behavior and evaluation.">
+<meta property="og:image" content="https://sristibafna36.github.io/files/sristi-bafna.jpg">
+<meta property="og:url" content="https://sristibafna36.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%232b1850'/%3E%3Cpath d='M6 26V18h5v8zM13.500 26V6h5v20zM21 26V12h5v14z' fill='%23e6c619'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="top wrap" aria-label="Main">
+  <a class="name" href="#main">Sristi Bafna</a>
+  <div><a href="#research">Research</a><a href="#work">Work</a><a href="#projects">Projects</a><a href="files/SristiBafna_CV.pdf">CV</a></div>
+</nav>
+
+<main id="main">
+  <!-- HERO: bar height = how unexpected each word is, in bits -->
+  <section class="hero wrap">
+    <div>
+      <h1><span class="w" style="--b:6.3">I<i data-bits="6.3"></i></span> <span class="w" style="--b:12.4">study<i data-bits="12.4"></i></span> <span class="w" style="--b:9.2">how<i data-bits="9.2"></i></span> <span class="w" style="--b:9.1">people<i data-bits="9.1"></i></span> <span class="w" style="--b:9.7">think,<i data-bits="9.7"></i></span> <span class="w" style="--b:13.2">speak<i data-bits="13.2"></i></span> <span class="w" style="--b:5.3">and<i data-bits="5.3"></i></span> <span class="w" style="--b:14.0">decide,<i data-bits="14.0"></i></span> <span class="w" style="--b:9.7">then<i data-bits="9.7"></i></span> <span class="w" style="--b:13.2">build<i data-bits="13.2"></i></span> <span class="w" style="--b:15.8">AI<i data-bits="15.8"></i></span> <span class="w" style="--b:13.1">systems<i data-bits="13.1"></i></span> <span class="w" style="--b:6.6">that<i data-bits="6.6"></i></span> <span class="w" style="--b:12.7">hold<i data-bits="12.7"></i></span> <span class="w" style="--b:8.7">up<i data-bits="8.7"></i></span> <span class="w" style="--b:11.0">against<i data-bits="11.0"></i></span> <span class="w" style="--b:11.3">real<i data-bits="11.3"></i></span> <span class="w" style="--b:12.1">human<i data-bits="12.1"></i></span> <span class="w" style="--b:14.3">behavior.<i data-bits="14.3"></i></span></h1>
+      <p class="note">Each bar shows how unexpected that word is in everyday English. In information theory, this is called surprisal, and it runs through much of my research. <button type="button" id="bits" aria-pressed="false">Show the numbers</button></p>
+    </div>
+    <figure>
+      <img src="files/sristi-bafna.jpg" width="760" height="760" alt="Sristi in a yellow jacket at a basketball arena, smiling and making two sevens with her hands">
+      <figcaption>Throwing up a 77 for Luka Dončić. Go Lakers.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap row" id="about">
+    <h2>About</h2>
+    <div class="lead">
+      <p>I’m a <b>master’s student in Data Science</b> at Johns Hopkins, graduating in May 2027, and a researcher in <a href="https://glintlab.org">Jennifer Hu’s lab</a>. Before this, I was a <b>Machine Learning Engineer</b> at Selkea.ai and a <b>Data Analyst</b> at Karya.</p>
+      <p>I’m interested in where language models and human behavior meet: how we package information when we communicate, whether AI can simulate how people answer, and whether it holds up with real users.</p>
+      <p>I studied computer science at Ashoka University in India, graduating <i>cum laude</i>. Outside work, I’m a Lakers fan and a sitcom addict.</p>
+      <p class="links"><a href="mailto:reach.sristibafna@gmail.com">Email</a><a href="https://www.linkedin.com/in/sristibafna/">LinkedIn</a><a href="https://github.com/sristibafna36">GitHub</a><a href="files/SristiBafna_CV.pdf">CV</a></p>
+    </div>
+  </section>
+
+  <section class="wrap row" id="research">
+    <h2>Research</h2>
+    <div>
+      <article>
+        <header><h3>Do signers spread information evenly?</h3><p class="when">Dec 2025 to now</p></header>
+        <p class="where"><a href="https://glintlab.org">Group for Language and Intelligence</a>, Johns Hopkins</p>
+        <p>Speakers tend to smooth out how much information they convey over time. In Jennifer Hu’s lab, I’m testing whether American Sign Language works the same way, by checking whether a sign’s predictability explains how long it takes to produce.</p>
+      </article>
+      <article>
+        <header><h3>Can simulated people pre-test a survey?</h3><p class="when">Dec 2025 to Dec 2026</p></header>
+        <p class="where"><a href="https://gligoric.cs.jhu.edu/">Computational Social Science Lab</a>, Johns Hopkins</p>
+        <p>Before a survey goes out, can language models tell you how people will answer? I designed and preregistered a study around the Baltimore Area Survey, locking predictions before anyone was interviewed so memorization couldn’t explain the results.</p>
+      </article>
+      <article>
+        <header><h3>When does a voice assistant conversation break down?</h3><p class="when">Sep 2026 to now</p></header>
+        <p class="where">AWS ProServe x JHU capstone</p>
+        <p>I’m building a diagnostic that uses surprisal, a measure of how unexpected each word is, to predict when a person and a voice assistant stop understanding each other. I’m mentored by a Senior Applied Scientist in AWS Generative AI.</p>
+      </article>
+      <article>
+        <header><h3>Does voice AI work for real callers?</h3><p class="when">Dec 2026 to now</p></header>
+        <p class="where">Center for Global Digital Health Innovation, Johns Hopkins</p>
+        <p>I help evaluate a multilingual voice support bot for UNHCR. The central question is whether results from synthetic callers still hold with real native speakers.</p>
+      </article>
+      <article>
+        <header><h3>Reading tumor tissue with computer vision</h3><p class="when">Apr to Dec 2022</p></header>
+        <p class="where">Mphasis Labs for Computational Thinking</p>
+        <p>I applied vision transformers, CNNs and clustering to biopsy slides to support the diagnosis of triple-negative breast cancer.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="wrap row" id="publications">
+    <h2>Publications</h2>
+    <div>
+      <article class="small"><h3>Can LLM-simulated Respondents Pre-test New Survey Questions?</h3><p><b>Sristi Bafna</b>, Mac MacComas, Michael Bader, Kristina Gligorić. Under review, 2026.</p></article>
+      <article class="small"><h3><a href="https://ojs.aaai.org/index.php/AAAI/article/view/21657">NEUROCRYPT: Coercion-Resistant Implicit Memory Authentication</a></h3><p>Ritul Satish, Niranjan Rajesh, Argha Chakrabarty, Aditi Jain, <b>Sristi Bafna</b>, Arup Mondal, Debayan Gupta. AAAI 2022, student abstract.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap row" id="work">
+    <h2>Work</h2>
+    <div>
+      <article class="small"><header><h3>Machine Learning Engineer, Selkea.ai</h3><p class="when">2024 to 2025</p></header><p>I worked with a large Indian bank on an AI co-pilot that helps compliance teams make sense of changing regulations.</p></article>
+      <article class="small"><header><h3>Data Analyst, Karya</h3><p class="when">2025</p></header><p>I mapped poverty across India’s districts and built the dashboards our teams relied on.</p></article>
+      <article class="small"><header><h3>Lead Research Assistant, Mozilla Foundation</h3><p class="when">2024 to 2025</p></header><p>I ran a responsible computing program and mentored student teams through their own research.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap row" id="projects">
+    <h2>Projects</h2>
+    <div class="two">
+      <article class="small"><h3><a href="https://theuncharted.lovable.app">Uncharted</a></h3><p>An AI travel guide that searches by mood instead of place, and leaves out the tourist traps. <a href="https://github.com/sristibafna36/theuncharted">Code</a></p></article>
+      <article class="small"><h3><a href="https://github.com/sristibafna36/argentiniancensusproject">Digitizing Argentina’s 1893 census</a></h3><p>Turning degraded census pages into data that political scientists at Johns Hopkins can use.</p></article>
+      <article class="small"><h3><a href="https://github.com/sristibafna36/capstone">Do neural networks know good grammar?</a></h3><p>My undergraduate thesis, on whether models can tell when a sentence sounds right.</p></article>
+      <article class="small"><h3>Understanding suicide risk with interpretable AI</h3><p>Language models grounded in psychological theory, built so you can see what drives each prediction.</p></article>
+      <article class="small"><h3><a href="https://github.com/sristibafna36/CCN_ISM">Curiosity and spikes</a></h3><p>An image classifier trained the way a brain might learn, using curiosity-driven learning and spiking neural networks.</p></article>
+      <article class="small"><h3>HALO</h3><p>A plan to send unused EVs and old school buses out as emergency responders after natural disasters. Third place at GreenHacks.</p></article>
+    </div>
+  </section>
+
+  <section class="wrap row" id="teaching">
+    <h2>Teaching and awards</h2>
+    <div>
+      <dl>
+        <dt>Statistical Methods and Data Analysis</dt><dd>Johns Hopkins, 2026 to now</dd>
+        <dt>Cognitive Psychology</dt><dd>Ashoka, 2023</dd>
+        <dt>AI and Data Analytics</dt><dd>Ashoka, 2023</dd>
+        <dt>Hopkins Merit Scholarship</dt><dd>Johns Hopkins, 2025</dd>
+        <dt>Mozilla Responsible Computing Challenge</dt><dd>One of 9 projects chosen in India, 2024</dd>
+        <dt>Student ambassador</dt><dd>Johns Hopkins, for prospective students</dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Say hello</h2>
+    <p><a href="mailto:reach.sristibafna@gmail.com">reach.sristibafna@gmail.com</a></p>
+    <p class="links"><a href="https://www.linkedin.com/in/sristibafna/">LinkedIn</a><a href="https://github.com/sristibafna36">GitHub</a><a href="files/SristiBafna_CV.pdf">CV (PDF)</a></p>
+  </div>
+</footer>
+<script>
+document.getElementById('bits').addEventListener('click',function(){
+  var on=document.body.classList.toggle('bits');
+  this.setAttribute('aria-pressed',on); this.textContent=on?'Hide the numbers':'Show the numbers';
+});
+</script>
+</body>
+</html>
